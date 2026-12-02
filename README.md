@@ -8,9 +8,9 @@ Traducción de los textos de **Star Citizen al español de España**, compatible
 | Canal | Versión compatible |
 |---|---|
 | **LIVE** | **4.10.3-LIVE.13220821** |
-| **PTU** | **5.0.0-PTU.13320575** |
+| **PTU** | **5.0.0-PTU.13329268** |
 
-**Última actualización de la traducción:** 01/12/2026.
+**Última actualización de la traducción:** 02/12/2026.
 
 ### [⬇️ Descargar traducción para LIVE y PTU](https://github.com/Doncasta1996/Star-Citizen-Spanish/archive/refs/heads/main.zip)
 
